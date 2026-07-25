@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Night Date</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Space+Mono:wght@400;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="film-strip film-strip--top" aria-hidden="true"></div>
+
+  <main id="app">
+
+    <section class="page page--home is-active" id="page-home">
+      <div class="marquee-glow" aria-hidden="true"></div>
+      <div class="home-content">
+        <p class="eyebrow">for Nuraiya ♥</p>
+        <h1 class="title">Movie&nbsp;Night<br>Date</h1>
+        <p class="subtitle">you can select whatever you want</p>
+
+        <button class="btn btn--primary btn--start" id="start-btn">
+          <span>start our date</span>
+        </button>
+
+        <div class="ticket" id="ticket">
+          <div class="ticket__stub">
+            <span class="ticket__rotated">ADMIT&nbsp;TWO</span>
+          </div>
+          <div class="ticket__main">
+            <p class="ticket__eyebrow">you are invited to the</p>
+            <h2 class="ticket__title">Movie Night Date!</h2>
+            <div class="ticket__row">
+              <span class="ticket__label">where?</span>
+              <a class="ticket__value ticket__link" href="https://discord.com/channels/@me/1262837163330899969" target="_blank" rel="noopener noreferrer">discord.com/channels/@me/1262837163330899969</a>
+            </div>
+            <div class="ticket__row">
+              <span class="ticket__label">when?</span>
+              <span class="ticket__value" id="ticket-date">August 14, 2026</span>
+            </div>
+          </div>
+          <div class="ticket__perf" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page page--select" id="page-movies">
+      <header class="page-head">
+        <p class="page-head__eyebrow">Step 1 / 3</p>
+        <h2 class="page-head__title">Tonight's Feature</h2>
+        <p class="page-head__hint">choose one film from the catalog</p>
+      </header>
+
+      <div class="grid grid--posters" id="movie-grid" data-group="movie">
+      </div>
+
+      <div class="page-actions">
+        <button class="btn btn--ghost" data-back="page-home">Back</button>
+        <button class="btn btn--primary" id="movies-next" disabled>Continue</button>
+      </div>
+    </section>
+
+    <section class="page page--select" id="page-food">
+      <header class="page-head">
+        <p class="page-head__eyebrow">Step 2 / 3</p>
+        <h2 class="page-head__title">Order at the Counter</h2>
+        <p class="page-head__hint">choose one dish</p>
+      </header>
+
+      <div class="grid grid--tiles" id="food-grid" data-group="food">
+      </div>
+
+      <div class="page-actions">
+        <button class="btn btn--ghost" data-back="page-movies">Back</button>
+        <button class="btn btn--primary" id="food-next" disabled>Continue</button>
+      </div>
+    </section>
+
+    <section class="page page--select" id="page-drinks">
+      <header class="page-head">
+        <p class="page-head__eyebrow">Step 3 / 3</p>
+        <h2 class="page-head__title">Pick Your Drink</h2>
+        <p class="page-head__hint">the last step!</p>
+      </header>
+
+      <div class="grid grid--tiles" id="drink-grid" data-group="drink">
+      </div>
+
+      <div class="page-actions">
+        <button class="btn btn--ghost" data-back="page-food">Back</button>
+        <button class="btn btn--primary" id="drinks-next" disabled>Roll the film</button>
+      </div>
+    </section>
+
+    <section class="page page--final" id="page-final">
+      <div class="marquee-glow" aria-hidden="true"></div>
+      <div class="final-content">
+        <p class="eyebrow">Correct! I love you</p>
+        <h2 class="title title--small">Enjoy the Show</h2>
+        <p class="subtitle">to accept invitation, please send this form to me ♥</p>
+
+        <div class="summary" id="summary">
+        </div>
+
+        <button class="btn btn--ghost" id="restart-btn">Start over</button>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="film-strip film-strip--bottom" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
